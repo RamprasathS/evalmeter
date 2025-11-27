@@ -1,0 +1,76 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evalmeter"
+version = "0.1.0"
+description = "Comprehensive evaluation library for Gen AI applications using AWS Bedrock"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ramprasath S", email = "ramprasath.s@example.com"}
+]
+keywords = ["ai", "evaluation", "bedrock", "llm", "claude", "genai", "evalmeter"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+dependencies = [
+    "boto3>=1.34.0",
+    "pandas>=2.0.0",
+    "click>=8.1.0",
+    "fastapi>=0.109.0",
+    "uvicorn[standard]>=0.27.0",
+    "plotly>=5.18.0",
+    "scikit-learn>=1.3.0",
+    "nltk>=3.8.0",
+    "rouge>=1.0.1",
+    "python-Levenshtein>=0.23.0",
+    "pydantic>=2.5.0",
+    "rich>=13.7.0",
+    "tqdm>=4.66.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-cov>=4.1.0",
+    "black>=23.12.0",
+    "ruff>=0.1.9",
+    "mypy>=1.8.0",
+]
+
+[project.scripts]
+evalmeter = "evalmeter.cli:main"
+evalmeter-api = "evalmeter.api.server:main"
+
+[project.urls]
+Homepage = "https://github.com/RamprasathS/evalmeter"
+Repository = "https://github.com/RamprasathS/evalmeter"
+Issues = "https://github.com/RamprasathS/evalmeter/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["evalmeter*"]
+
+[tool.black]
+line-length = 100
+target-version = ['py39']
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.mypy]
+python_version = "3.9"
+warn_return_any = true
+warn_unused_configs = true

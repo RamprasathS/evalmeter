@@ -1,0 +1,47 @@
+.compare {
+  animation: fadeIn 0.5s ease;
+}
+
+.select-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.select-grid label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #64748b;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.select-grid select {
+  width: 100%;
+}
+
+.diff-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.diff-badge.positive {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.diff-badge.negative {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.diff-badge.neutral {
+  background: #f1f5f9;
+  color: #475569;
+}

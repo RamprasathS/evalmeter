@@ -1,0 +1,6 @@
+input,output,expected
+"What is 2+2?","4","4"
+"What is the capital of France?","Paris","Paris"
+"Who wrote Romeo and Juliet?","William Shakespeare","William Shakespeare"
+"What is the largest planet?","Jupiter","Jupiter"
+"What is H2O?","Water","Water"

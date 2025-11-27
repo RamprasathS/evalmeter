@@ -1,0 +1,27 @@
+[
+  {
+    "input": "What is blockchain?",
+    "output": "Blockchain is a distributed ledger technology that records transactions across multiple computers in a way that makes it difficult to alter retroactively.",
+    "expected": "Blockchain is a decentralized, distributed ledger that records transactions across a network of computers."
+  },
+  {
+    "input": "What is cryptocurrency?",
+    "output": "Cryptocurrency is a digital or virtual currency that uses cryptography for security and operates independently of a central bank.",
+    "expected": "Cryptocurrency is a digital currency that uses cryptographic techniques to secure transactions and control the creation of new units."
+  },
+  {
+    "input": "What is cloud computing?",
+    "output": "Cloud computing is the delivery of computing services over the internet, including storage, processing power, and applications.",
+    "expected": "Cloud computing is the on-demand availability of computer system resources, especially data storage and computing power, without direct active management by the user."
+  },
+  {
+    "input": "What is cybersecurity?",
+    "output": "Cybersecurity is the practice of protecting systems, networks, and programs from digital attacks.",
+    "expected": "Cybersecurity is the practice of defending computers, servers, mobile devices, electronic systems, networks, and data from malicious attacks."
+  },
+  {
+    "input": "What is the Internet of Things?",
+    "output": "IoT refers to the network of physical devices embedded with sensors and software that connect and exchange data over the internet.",
+    "expected": "The Internet of Things (IoT) is a system of interrelated computing devices, mechanical and digital machines, objects, animals or people with unique identifiers and the ability to transfer data over a network."
+  }
+]

@@ -1,0 +1,27 @@
+.dashboard {
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.stat-icon {
+  color: #2563eb;
+  margin-bottom: 0.5rem;
+}
+
+.stat-icon.success {
+  color: #059669;
+}
+
+.stat-icon.error {
+  color: #dc2626;
+}

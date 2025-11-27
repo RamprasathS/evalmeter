@@ -1,0 +1,100 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Node (for UI)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# UI Build
+ui/dist/
+ui/build/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+.DS_Store
+
+# AWS
+.aws/
+
+# Documentation builds
+docs/_build/
+site/
+
+# Development scripts (not for distribution)
+restart-api.sh
+test_api.py
+migrate_database.py
+
+# Redundant documentation (covered in README)
+QUICKSTART.md
+QUICK_START_UI.md
+SETUP.md
+UI_GUIDE.md
+TESTING_GUIDE.md
+MIGRATION_GUIDE.md
+ARCHITECTURE.md

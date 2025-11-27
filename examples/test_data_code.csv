@@ -1,0 +1,6 @@
+input,output,expected
+"Write a Python function to add two numbers","def add(a, b):\n    return a + b","def add(a, b):\n    return a + b"
+"Write a function to check if a number is even","def is_even(n):\n    return n % 2 == 0","def is_even(num):\n    return num % 2 == 0"
+"Write a function to reverse a string","def reverse(s):\n    return s[::-1]","def reverse_string(text):\n    return text[::-1]"
+"Write a function to find the maximum in a list","def find_max(lst):\n    return max(lst)","def find_max(numbers):\n    return max(numbers)"
+"Write a function to calculate factorial","def factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n-1)","def factorial(n):\n    if n == 0 or n == 1:\n        return 1\n    return n * factorial(n - 1)"

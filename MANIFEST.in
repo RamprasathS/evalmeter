@@ -1,0 +1,18 @@
+include README.md
+include LICENSE
+include CHANGELOG.md
+include CONTRIBUTING.md
+include pyproject.toml
+
+recursive-include evalmeter *.py
+recursive-include examples *.csv *.jsonl *.json *.py *.md
+recursive-include docs *.md
+recursive-include demo *.png *.gif
+
+# Exclude unnecessary files
+global-exclude __pycache__
+global-exclude *.py[co]
+global-exclude .DS_Store
+global-exclude *.swp
+global-exclude *.swo
+exclude demo/*.mp4
